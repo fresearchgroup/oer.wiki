@@ -1,5 +1,3 @@
-Welcome to the OER Repository Platform wiki!
-
 **DSPACE INSTALLATION**
 
 This article provides a step-by-step guide to the DSpace installation process. 
