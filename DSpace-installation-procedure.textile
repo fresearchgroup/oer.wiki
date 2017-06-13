@@ -1,7 +1,7 @@
 **DSPACE INSTALLATION**
 
 This article provides a step-by-step guide to the DSpace installation process. 
-The following website was referred for the installation: [DSpace installation guide](http://wiki.lib.sun.ac.za/index.php?title=SUNScholar/DSpace)
+The following website was referred for the installation: "DSpace installation guide":http://wiki.lib.sun.ac.za/index.php?title=SUNScholar/DSpace 
 The steps are as follows:
 
 **1	Install Ubuntu**
@@ -288,7 +288,7 @@ For DSpace 6.X:
 <br>
 <pre><code>tar -xzvf $HOME/dspace-6.0-src-release.tar.gz</code></pre>
 
-**3.2.2	**
+**3.2.2**
 <br>
 To be able to simplify the wiki documentation when doing upgrades and to simply path references to the source code we create a shortcut or in the Unix world a "symbolic link" to point to the source folder of interest.
 This creates the $HOME/source path which will then be used for all of the following documentation to refer to the source code.
@@ -310,34 +310,16 @@ Check the file to make sure the following critical "Server Configuration" and "D
 **3.3.1	Server Configuration**
 <br>
 Replace all the places with a pair of percent signs (%something%) in the example below with the settings for your system.
-
+"Server configuration table":https://ibb.co/ho08Ck
 !https://ibb.co/ho08Ck!
 
-Description	Setting	Comments
-Installation Folder	dspace.install.dir = /dspace	Make sure you have created the "dspace" user.
-
-Hostname for the repository	dspace.hostname = ip address	This is the hostname you decided to use for your repository.
-
-Base URL for the repository	dspace.baseUrl = %http://ipaddress%
-Make sure to remove the "8080" port reference.
-Default user interface	dspace.ui = jspui	We selected the XMLUI.
-The URL link used	dspace.url = ${dspace.baseUrl}	Make sure to remove the "/${dspace.ui}".
-The long name for the repository	dspace.name = %SUNScholar Research Repository%	This is usually for the repository manager to decide.
-SOLR server connection	solr.server = http://localhost/solr
-Make sure that you deploy the SOLR java web app correctly and make sure to remove the "8080" port reference.
-
-The default language	default.language = %en_ZA%	Make sure to select the correct language for your region.
 
 **3.3.2	Database Configuration**
 <br>
 Replace all the places with a pair of percent signs (%something%) in the example below with the settings for your system.
+"Database configuration table":https://ibb.co/eLnc55
+!https://ibb.co/eLnc55!
 
-Description	Setting	Comments
-Database driver	db.driver=org.postgresql.Driver	We selected the PostgreSQL driver.
-
-Database connection URL	db.url=jdbc:postgresql://localhost:5432/dspace	We connect locally on port 5432 to the "dspace" database.
-Database credentials	db.username=%dspace%
-db.password=%dspace%	Supply your own very secret credentials.
 
 **3.3.3	Example Config**
 <br>
