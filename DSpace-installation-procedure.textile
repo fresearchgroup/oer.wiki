@@ -310,6 +310,9 @@ Check the file to make sure the following critical "Server Configuration" and "D
 **3.3.1	Server Configuration**
 <br>
 Replace all the places with a pair of percent signs (%something%) in the example below with the settings for your system.
+
+!https://ibb.co/ho08Ck!
+
 Description	Setting	Comments
 Installation Folder	dspace.install.dir = /dspace	Make sure you have created the "dspace" user.
 
