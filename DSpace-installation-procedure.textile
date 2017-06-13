@@ -511,9 +511,9 @@ loglevel.other = INFO
 #Possible values (from most to least info): DEBUG, INFO, WARN, ERROR, FATAL
 loglevel.dspace = INFO
 #loglevel.dspace: Log level for all DSpace-specific code (org.dspace.*)
-#Possible values (from most to least info): DEBUG, INFO, WARN, ERROR, FATAL</code></pre>
-Save and exit the file.
+#Possible values (from most to least info): DEBUG, INFO, WARN, ERROR, FATAL</code></pre>Save and exit the file.
 <br>
+
 **3.4 Build the DSpace Java webapps**
 <br>
 First make sure we have the right file permissions for a build.
@@ -544,7 +544,7 @@ If your maven proxy settings are ok and you still get download errors, then try 
 <pre><code>mvn install</code></pre>
 If nothing starts downloading or you get download errors, then check your maven config file for proxy settings or ask for an open connection to the internet for your server from your central IT department.
 Another possibility of a failure to build maybe a slow machine, in that case just restart the build several times until the build is complete.
-
+<br>
 **3.5 Install the DSpace Java webapps**
 <br>
 After the java webapp WAR files have been complied they need to be "installed" by the java "ant" installer in preparation for them to be hosted by the Tomcat java webapp server.
@@ -582,18 +582,17 @@ WARNING: Password will appear on-screen.
 Password: XXXXXXXX
 Again to confirm: XXXXXXXX
 Is the above data correct? (y or n): y
-Administrator account created</code></pre>
-This is what should happen.
+Administrator account created</code></pre>This is what should happen.
 Change the %emailaddress% to the email address of the "system admin" or "repository manager" or "scholarly communications director".
-
+<br>
 **3.6.3	Start the Tomcat server**
 <br>
 Type the following as the "dspace" user:
 <pre><code>cd
 sudo service tomcat7 start</code></pre>
- 
+
 **3.7	Enable the DSpace Java webapps on the Java Tomcat server**
-<br>	
+<br>
 The DSpace webapps have been compiled in the $HOME/webapps folder but Tomcat only serves up webapps in the /var/lib/tomcatX/webapps folder.
 So, how do we get all the files into the Tomcat webapps folder?
 There are several methods. I selected what I call the "automatic linkage" method: if you change anything in the DSpace $HOME/webapps folder and then re-compile, the changes automatically occur in the Tomcat /var/lib/tomcatX/webapps folder.
@@ -614,10 +613,10 @@ sudo ln -s /dspace/webapps/xmlui</code></pre>
 <br>
 DSpace has two web interfaces, the XMLUI and the JSPUI. This procedure allows you to select which interface will be used as the ROOT webapp. In other words, the one that does not need a /xmlui or a /jspui URL addition.
 Start by removing the default Tomcat ROOT webapp with the following command:
-<pre><code>sudo rm -rf /var/lib/tomcat7/webapps/ROOT</code></pre>
-Then apply one of the following.
+<pre><code>sudo rm -rf /var/lib/tomcat7/webapps/ROOT</code></pre>Then apply one of the following.
 Easy to setup but hard to customize and has a high server load.
 Type the following to make the JSPUI the default interface.
+<br>
 <pre><code>cd /var/lib/tomcat7/webapps
 sudo ln -s /dspace/webapps/jspui ROOT</code></pre>
 
@@ -645,14 +644,12 @@ You can view the restart log if you want by typing the following:
 **3.8	Login to the DSpace application as the “super-admin” user**
 <br>
 Restart your server by typing the following.
-<pre><code>sudo reboot</code></pre>
-After the reboot, type the following in the browser address bar on your local computer:
-<pre><code>http://%hostname%</code></pre>
-Replace %hostname% with the hostname of your server.
+<pre><code>sudo reboot</code></pre>After the reboot, type the following in the browser address bar on your local computer:
+<pre><code>http://%hostname%</code></pre>Replace %hostname% with the hostname of your server.
 1) Select Login.
 2) Then Email Login.
 3) Login with the DSpace admin user, email address and password determined from Step 7 previously.
-
+<br>
 Please Note:
 If you have installed a test version of DSpace on a local Ubuntu computer, then type the following to connect to your test server.
 <pre><code>http://localhost</code></pre>
