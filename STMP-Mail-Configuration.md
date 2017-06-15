@@ -55,7 +55,11 @@ myhostname = smtp.cse.iitb.ac.in
     `inet_interfaces = 127.0.0.1`
 
 
+* Save and close the file. Since you changed to inet_interfaces, stop and start Postfix, type
 
+`    $ sudo systemctl stop postfix`
+
+    `$ sudo systemctl start postfix`
 
 
       
