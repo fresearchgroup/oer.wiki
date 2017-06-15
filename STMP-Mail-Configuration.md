@@ -63,7 +63,7 @@ myhostname = smtp.cse.iitb.ac.in
 
 
 ### Administrator Side Configuration 
-If your internet is operated by a college server, then it might be the case that your machine's IP address is n't registered for the same. If that is so, then each time you try to register a new user(through GUI), an error is thrown, even if the SMTP and postfix is 
+If your internet connection is hosted by a college or any int  server, then it might be the case that your machine's IP address is n't registered for the same. If that is so, then each time you try to register a new user(through GUI), an error is thrown, even if postfix is working in the terminal.
 Below is the screen-shot of the error which occurred in our case.
 
 [[https://image.ibb.co/dAZh7k/Screenshot_from_2017_06_15_14_43_46.png]]
