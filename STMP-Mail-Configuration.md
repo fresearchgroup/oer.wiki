@@ -40,7 +40,7 @@ myhostname = smtp.cse.iitb.ac.in
 
 * Edit the the file as follows:
 
-    smtp_sasl_auth_enable = yes
+    `smtp_sasl_auth_enable = yes
 
     smtp_sasl_password_maps = static:YOUR-SMTP-USER-NAME-HERE:YOUR-SMTP-SERVER-PASSWORD-HERE
 
@@ -52,7 +52,7 @@ myhostname = smtp.cse.iitb.ac.in
 
     relayhost = [YOUR-SMTP-SERVER-IP-HERE]:587
 
-    inet_interfaces = 127.0.0.1
+    inet_interfaces = 127.0.0.1`
 
 
 
