@@ -2,4 +2,7 @@
 In this wiki page we will concentrate on the steps followed during the SMTP email configuration. Before jumping straight to the configuration, let us try to understand the need of Simple Mail Transfer Protocol (SMTP) in the DSPACE, environment. 
 
 ## Why do we really need SMTP?
-Email registration allows user to register and login using only email address. Users can then login using their email address and password for authentication. A user-name and a unique user ID is generated based on the user name part of the email address. SMTP provides a set of codes that simplify the communication of email messages between email servers (the network computer that handles email coming to you and going out). 
+Email registration allows user to register and login using only email address. Users can then login using their email address and password for authentication. A user-name and a unique user ID is generated based on the user name part of the email address. SMTP provides a set of codes that simplify the communication of email messages between email servers (the network computer that handles email coming to you and going out).  When you send a message out, it's turned into strings of text that are separated by the code words (or numbers) that identify the purpose of each section. SMTP spells out and directs how your email moves from your computer's MTA to an MTA on another computer, and even several computers. For this project, POSTFIX is used as a Mail Transferring Agent.
+
+## Steps to configure SMTP.
+1. Install the postfix mail server. Postfix is a free and open-source mail transfer agent (MTA) that routes and delivers electronic mail, intended as an alternative to Sendmail MTA.
