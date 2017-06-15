@@ -62,4 +62,4 @@ myhostname = smtp.cse.iitb.ac.in
     `$ sudo systemctl start postfix`
 
 
-      
+### Administrator Side Configuration 
