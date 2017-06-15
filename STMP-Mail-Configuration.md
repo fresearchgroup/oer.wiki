@@ -40,18 +40,20 @@ myhostname = smtp.cse.iitb.ac.in
 
 * Edit the the file as follows:
 
-`# Enable auth`
-`smtp_sasl_auth_enable = yes`
-`# Set username and password`
-`smtp_sasl_password_maps = static:YOUR-SMTP-USER-NAME-HERE:YOUR-SMTP-SERVER-PASSWORD-HERE`
-`smtp_sasl_security_options = noanonymous`
-`# Turn on tls encryption `
-`smtp_tls_security_level = encrypt`
-`header_size_limit = 4096000`
-`# Set external SMTP relay host here IP or hostname accepted along with a port number. `
-`relayhost = [YOUR-SMTP-SERVER-IP-HERE]:587`
-`# accept email from our web-server only `
-`inet_interfaces = 127.0.0.1`
+`# Enable auth
+
+ smtp_sasl_auth_enable = yes
+
+ # Set username and password
+smtp_sasl_password_maps = static:YOUR-SMTP-USER-NAME-HERE:YOUR-SMTP-SERVER-PASSWORD-HERE
+smtp_sasl_security_options = noanonymous
+# Turn on tls encryption
+smtp_tls_security_level = encrypt
+header_size_limit = 4096000
+# Set external SMTP relay host here IP or hostname accepted along with a port number. 
+relayhost = [YOUR-SMTP-SERVER-IP-HERE]:587
+# accept email from our web-server only 
+inet_interfaces = 127.0.0.1`
 
 
 
