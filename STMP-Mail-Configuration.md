@@ -10,7 +10,12 @@ Email registration allows user to register and login using only email address. U
 
   `sudo apt-get install postfix`
 
-After running the following command, a series pop-up windows will be displayed on the terminal, which asks the user to set parameters for enabling the mail server. 
+A series pop-up windows will be displayed on the terminal, which asks the user to set parameters for enabling the mail server. 
 
 [[https://image.ibb.co/m76b05/smtp_step1.png]]
+
+* Choose a Internet with site in this step.
+
+[[https://image.ibb.co/nLSzL5/smtp_internet_with_site.png]]
+
       
