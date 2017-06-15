@@ -127,3 +127,8 @@ Below is the screen-shot of the error which occurred in our case.
 [[https://image.ibb.co/dAZh7k/Screenshot_from_2017_06_15_14_43_46.png]]
 
 To fix the above error, contact the administrator of the host server. 
+
+## References
+
+https://amdmaher.wordpress.com/2013/05/26/configure-smtp-mail-server-on-dspace/
+https://wiki.duraspace.org/display/DSDOC6x/Configuration+Reference#ConfigurationReference-DSpaceEmailSettings
