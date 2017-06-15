@@ -1,0 +1,4 @@
+## INTRODUCTION
+In this wiki page we will concentrate on the steps followed during the SMTP email configuration. Before jumping straight to the configuration, let us try to understand the need of Simple Mail Transfer Protocol (SMTP) in the DSPACE, environment. 
+
+## WHY DO WE REALLY NEED SMTP ?
