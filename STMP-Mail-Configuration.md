@@ -1,4 +1,4 @@
-# INTRODUCTION
+## Introduction
 In this wiki page we will concentrate on the steps followed during the SMTP email configuration. Before jumping straight to the configuration, let us try to understand the need of Simple Mail Transfer Protocol (SMTP) in the DSPACE, environment. 
 
 ## Why do we really need SMTP?
@@ -18,6 +18,7 @@ A series pop-up windows will be displayed on the terminal, which asks the user t
 
 * Choose a Internet with site in this step.
 The user will prompted 
+
 [[https://image.ibb.co/nLSzL5/smtp_internet_with_site.png]]
 
 * Type fully qualified name of your domain such as smtp.domain-name.
@@ -45,8 +46,8 @@ myhostname = smtp.cse.iitb.ac.in
     `smtp_sasl_security_options = noanonymous`
     `smtp_tls_security_level = encrypt`
     `header_size_limit = 4096000`
-    `relayhost = [YOUR-SMTP-SERVER-IP-HERE]:587`
-    `inet_interfaces = 127.0.0.1`
+    `relayhost = [YOUR-SMTP-SERVER-IP-HERE]      `
+    `inet_interfaces = 127.0.0.0/8`
 
 
 `* Save and close the file. Since you changed to inet_interfaces, stop and start Postfix, type`
@@ -62,14 +63,14 @@ Following changes were made in dspace.cfg which is located in the folder: [dspac
     ##### Email settings ######
 
     #SMTP mail server (allows DSpace to send email notifications)
-    mail.server = smtp.gmail.com
+    mail.server = localhost
 
     #SMTP mail server authentication username and password (if required)
-    mail.server.username =sunakshitejwani@gmail.com
-    mail.server.password =dspace
+    #mail.server.username =sunakshitejwani@gmail.com
+    #mail.server.password =dspace
 
     #SMTP mail server alternate port (defaults to 25)
-    mail.server.port = 465
+    mail.server.port = 25
 
     #From address for mail
     #All mail from the DSpace site will use this 'from' address
@@ -86,7 +87,7 @@ Following changes were made in dspace.cfg which is located in the folder: [dspac
 
     #General site administration (Webmaster) e-mail
     #System notifications/reports and other sysadmin emails are sent to this address
-    mail.admin = sunakshitejwani@gmail.com
+    mail.admin = sunakshit17@cse.iitb.ac.in
 
     #Recipient for server errors and alerts (defaults to mail.admin)
     alert.recipient = ${mail.admin}
