@@ -18,4 +18,7 @@ A series pop-up windows will be displayed on the terminal, which asks the user t
 
 [[https://image.ibb.co/nLSzL5/smtp_internet_with_site.png]]
 
+* Type fully qualified name of your domain such as smtp.domain-name.
+[[https://image.ibb.co/kOCKnk/Step3.jpg]]
+
       
