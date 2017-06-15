@@ -310,13 +310,13 @@ Check the file to make sure the following critical "Server Configuration" and "D
 **3.3.1	Server Configuration**
 <br>
 Replace all the places with a pair of percent signs (%something%) in the example below with the settings for your system.
-
+!https://image.ibb.co/hgWjL5/Capture1.jpg(Server configuration table)!
 
 
 **3.3.2	Database Configuration**
 <br>
 Replace all the places with a pair of percent signs (%something%) in the example below with the settings for your system.
-
+!https://image.ibb.co/cBgjL5/Capture2.jpg(Database configuration table)!
 
 
 
