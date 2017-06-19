@@ -9,6 +9,9 @@ First of all you are required to prepare the dspace system to embed video playba
 
 `$ mvn package -Dmirage2.on=true`
 
+    `# WARNING: This command will only work if you've manually installed *all* the prerequisites for Mirage 2`
+    `mvn package -Dmirage2.on=true -Dmirage2.deps.included=false`
+
 If you wish to speed up the Mirage 2 build process, you can do so by pre-installing all of the Mirage 2 dependencies on your system (by default they will be downloaded each time you rebuild Mirage 2).  This will significantly shorten the build process for Mirage 
 
 2. The steps to install the dependencies are: 
@@ -149,3 +152,13 @@ The item-view.xsl file checks for the existence of an mp4 and a webm file, and i
 
  
     </xsl:template>
+
+
+## REFERENCES: 
+For any issues related to mirage2 installation or video playback modifications please visit the following links :: 
+
+* http://wiki.lib.sun.ac.za/index.php?title=SUNScholar/XMLUI_Theme/M2
+* https://wiki.duraspace.org/display/DSDOC6x/Mirage+2+Configuration+and+Customization
+* https://vtechworks.lib.vt.edu/bitstream/handle/10919/64774/c4lj_gilbertson_mcvoy_dspace_video.pdf?sequence=1
+
+
