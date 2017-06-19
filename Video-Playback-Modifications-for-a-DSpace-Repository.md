@@ -5,11 +5,13 @@ First of all you are required to prepare the dspace system to embed video playba
 
 ## INSTALL MIRAGE2 THEME
 
-1. By default, DSpace does not build the Mirage 2 theme (as it lengthens the normal build process).  However, you can easily tell DSpace to build Mirage 2 by running the following from your [dspace-source] directory: 
+1). By default, DSpace does not build the Mirage 2 theme (as it lengthens the normal build process).  However, you can easily tell DSpace to build Mirage 2 by running the following from your [dspace-source] directory: 
 
 `$ mvn package -Dmirage2.on=true`
 
-If you wish to speed up the Mirage 2 build process, you can do so by pre-installing all of the Mirage 2 dependencies on your system (by default they will be downloaded each time you rebuild Mirage 2).  This will significantly shorten the build process for Mirage 2. The steps to install the dependencies are: 
+If you wish to speed up the Mirage 2 build process, you can do so by pre-installing all of the Mirage 2 dependencies on your system (by default they will be downloaded each time you rebuild Mirage 
+
+2).  This will significantly shorten the build process for Mirage 2. The steps to install the dependencies are: 
 
  ### Prerequisites for OSX / Linux
 * GIT: If git is not installed in the system then download it using the following command given below:
