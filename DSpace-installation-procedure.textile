@@ -522,9 +522,7 @@ When complete you will get a message at the end like this:
 
 **3.4.1	Troubleshooting**
 <br>
-If your maven proxy settings are ok and you still get download errors, then try the following:
-<pre><code>mvn install</code></pre>
-If nothing starts downloading or you get download errors, then check your maven config file for proxy settings or ask for an open connection to the internet for your server from your central IT department.
+If your maven proxy settings are ok and you still get download errors, then try the following:<pre><code>mvn install</code></pre>If nothing starts downloading or you get download errors, then check your maven config file for proxy settings or ask for an open connection to the internet for your server from your central IT department.
 Another possibility of a failure to build maybe a slow machine, in that case just restart the build several times until the build is complete.
 <br>
 **3.5 Install the DSpace Java webapps**
@@ -649,12 +647,9 @@ If you have installed a test version of DSpace on a local Ubuntu computer, then 
 <br>
 Solr will not be able to create the directory, thereby resulting in an error, which can be resolved by typing in the following two commands:
 <pre><code>sudo chown tomcat7:tomcat7 -R /dspace/webapps/solr
-sudo chmod 777 -R /dspace</code></pre>
+sudo chmod 777<pre><code> -R /dspace</code></pre>
 
 Also, in case the Logout is not functioning properly i.e. if an error message or blank page appears on doing logout, then correct it as follows:
 <pre><code>sudo gedit  /etc/tomcat/context.xml
 </code></pre>In this context.xml file, replace
-
-<pre><code><Context></code></pre>with
-
-<pre><code><Context useRelativeRedirects ="false"></code></pre>
+<pre><code><Context></code></pre>with<pre><code><Context useRelativeRedirects ="false"></code></pre>
