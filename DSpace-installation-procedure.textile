@@ -555,6 +555,7 @@ sudo service tomcat7 stop</code></pre>
 Then create the account:
 <pre><code>sudo ./source/dspace/bin/dspace create-administrator</code></pre>
 
+
 Fill in all the details when prompted and keep the credentials a secret. See example activation below:
 <pre><code>Creating an initial administrator account
 E-mail address: %emailaddress%
@@ -570,9 +571,16 @@ Change the %emailaddress% to the email address of the "system admin" or "reposit
 **3.6.3	Start the Tomcat server**
 <br>
 Type the following as the "dspace" user:
+<br>
 <pre><code>cd
 sudo service tomcat7 start</code></pre>
 
+**3.6.4	Troubleshooting**
+<br>
+In case an ERROR arises here, go to the mentioned directory and open the file "dspace";
+<pre><code>cd /source/dspace/bin 
+sudo gedit dspace</code></pre> in this file, change the value in the DSPACEDIR to /dspace. By default, DSPACEDIR is at line number 14.
+<br>
 **3.7	Enable the DSpace Java webapps on the Java Tomcat server**
 <br>
 The DSpace webapps have been compiled in the $HOME/webapps folder but Tomcat only serves up webapps in the /var/lib/tomcatX/webapps folder.
@@ -637,3 +645,16 @@ If you have installed a test version of DSpace on a local Ubuntu computer, then 
 <pre><code>http://localhost</code></pre>
 
 
+**3.8.1	Troubleshooting**
+<br>
+Solr will not be able to create the directory, thereby resulting in an error, which can be resolved by typing in the following two commands:
+<pre><code>sudo chown tomcat7:tomcat7 -R /dspace/webapps/solr
+sudo chmod 777 -R /dspace</code></pre>
+
+Also, in case the Logout is not functioning properly i.e. if an error message or blank page appears on doing logout, then correct it as follows:
+<pre><code>sudo gedit  /etc/tomcat/context.xml
+</code></pre>In this context.xml file, replace
+
+<pre><code><Context></code></pre>with
+
+<pre><code><Context useRelativeRedirects ="false"></code></pre>
