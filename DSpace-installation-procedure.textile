@@ -299,7 +299,7 @@ ln -s dspace-6.0-src-release source</code></pre>
 
 See example below:
 <pre><code>dspace@repository:~$ ls -l source
-lrwxrwxrwx 1 dspace dspace 35 Dec 18 11:47 source -> /home/dspace/dspace-5.5-src-release</code></pre>
+lrwxrwxrwx 1 dspace dspace 35 Dec 18 11:47 source -> /dspace/dspace-5.5-src-release</code></pre>
 
 **3.3	 Edit the DSpace configuration**
 <br>
@@ -350,7 +350,7 @@ Replace all the places with a pair of percent signs (%something%) in the example
 #"dspace.dir" setting in the final "dspace.cfg" file. It can be
 #modified later on in your "dspace.cfg", if needed.
 
-dspace.install.dir = /home/dspace
+dspace.install.dir = /dspace
 
 #DSpace host name - should match base URL.  Do not include port number
 dspace.hostname = %scholar.sun.ac.za%
@@ -611,11 +611,11 @@ sudo ls -l</code></pre>
 See example listing below.
 <pre><code>dspace@ir1:/var/lib/tomcat7/webapps$ ls -l
 total 0
-lrwxrwxrwx 1 root    root         24 2012-09-05 11:28 oai -> /home/dspace/webapps/oai
-lrwxrwxrwx 1 root    root         25 2012-09-05 11:28 rest -> /home/dspace/webapps/rest
-lrwxrwxrwx 1 root    root         26 2012-09-05 11:28 ROOT -> /home/dspace/webapps/xmlui
-lrwxrwxrwx 1 root    root         25 2012-09-05 11:28 solr -> /home/dspace/webapps/solr
-lrwxrwxrwx 1 root    root         26 2012-09-05 11:28 sword -> /home/dspace/webapps/sword</code></pre>
+lrwxrwxrwx 1 root    root         24 2012-09-05 11:28 oai -> /dspace/webapps/oai
+lrwxrwxrwx 1 root    root         25 2012-09-05 11:28 rest -> /dspace/webapps/rest
+lrwxrwxrwx 1 root    root         26 2012-09-05 11:28 ROOT -> /dspace/webapps/xmlui
+lrwxrwxrwx 1 root    root         25 2012-09-05 11:28 solr -> /dspace/webapps/solr
+lrwxrwxrwx 1 root    root         26 2012-09-05 11:28 sword -> /dspace/webapps/sword</code></pre>
 
 Type the following:
 <pre><code>sudo service tomcat7 restart</code></pre>
