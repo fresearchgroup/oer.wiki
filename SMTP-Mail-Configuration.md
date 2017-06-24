@@ -1,8 +1,8 @@
 ## Introduction
-In this wiki page we will concentrate on the steps followed during the SMTP email configuration. Before jumping straight to the configuration, let us try to understand the need of Simple Mail Transfer Protocol (SMTP) in the DSPACE, environment. 
+In this wiki page we will concentrate on the steps followed during the SMTP email configuration. Before jumping straight to the configuration, let us try to understand the need of Simple Mail Transfer Protocol (SMTP) in the DSpace, environment. 
 
 ## Why do we really need SMTP?
-Email registration allows user to register and login using only email address. Users can then login using their email address and password for authentication. A user-name and a unique user ID is generated based on the user name part of the email address. SMTP provides a set of codes that simplify the communication of email messages between email servers (the network computer that handles email coming to you and going out).  When you send a message out, it's turned into strings of text that are separated by the code words (or numbers) that identify the purpose of each section. SMTP spells out and directs how your email moves from your computer's MTA to an MTA on another computer, and even several computers. For this project, POSTFIX is used as a Mail Transferring Agent.
+Email registration allows user to register and login using only email address. Users can then login using their email address and password for authentication. A user-name and a unique user ID is generated based on the user name part of the email address. SMTP provides a set of codes that simplify the communication of email messages between email servers (the network computer that handles email coming to you and going out).  When you send a message out, it's turned into strings of text that are separated by the code words (or numbers) that identify the purpose of each section. SMTP spells out and directs how your email moves from your computer's MTA (Mail Transferring Agent) to an MTA on another computer, and even several computers. For this project, POSTFIX is used as a Mail Transferring Agent.
 
 ## Steps to configure SMTP.
 
@@ -10,7 +10,7 @@ Email registration allows user to register and login using only email address. U
 1. Install the postfix mail server. Postfix is a free and open-source mail transfer agent (MTA) that routes and delivers electronic mail, intended as an alternative to Sendmail MTA.
 * Install postfix by running the following command on SMTP. 
 
-  $ `sudo apt-get install postfix`
+  `$ sudo apt-get install postfix`
 
 A series pop-up windows will be displayed on the terminal, which asks the user to set parameters for enabling the mail server. 
 
@@ -41,20 +41,26 @@ myhostname = smtp.cse.iitb.ac.in
 
 * Edit the the file as follows:
 
-`    smtp_sasl_auth_enable = yes`
+    `smtp_sasl_auth_enable = yes`
+
     `smtp_sasl_password_maps = static:YOUR-SMTP-USER-NAME-HERE:YOUR-SMTP-SERVER-PASSWORD-HERE`
+
     `smtp_sasl_security_options = noanonymous`
+
     `smtp_tls_security_level = encrypt`
+
     `header_size_limit = 4096000`
-    `relayhost = [YOUR-SMTP-SERVER-IP-HERE]      `
+
+    `relayhost = [YOUR-SMTP-SERVER-IP-HERE]`
+
     `inet_interfaces = 127.0.0.0/8`
 
 
-`* Save and close the file. Since you changed to inet_interfaces, stop and start Postfix, type`
+* Save and close the file. Since you changed to inet_interfaces, stop and start Postfix, type
 
-    `$ sudo systemctl stop postfix`
+   ``` $ sudo systemctl stop postfix```
 
-    `$ sudo systemctl start postfix`
+    ```$ sudo systemctl start postfix```
 
 ### Dspace settings
 Following changes were made in dspace.cfg which is located in the folder: [dspace-source]/dspace/config/local.cfg.
