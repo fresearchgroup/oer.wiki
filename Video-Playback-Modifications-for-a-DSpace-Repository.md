@@ -9,8 +9,8 @@ First of all you are required to prepare the dspace system to embed video playba
 
 `$ mvn package -Dmirage2.on=true`
 
-    `# WARNING: This command will only work if you've manually installed *all* the prerequisites for Mirage 2`
-    `mvn package -Dmirage2.on=true -Dmirage2.deps.included=false`
+    # WARNING: This command will only work if you've manually installed *all* the prerequisites for Mirage 2
+    mvn package -Dmirage2.on=true -Dmirage2.deps.included=false
 
 If you wish to speed up the Mirage 2 build process, you can do so by pre-installing all of the Mirage 2 dependencies on your system (by default they will be downloaded each time you rebuild Mirage 2).  This will significantly shorten the build process for Mirage 
 
