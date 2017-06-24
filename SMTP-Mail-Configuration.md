@@ -127,10 +127,10 @@ Following changes were made in dspace.cfg which is located in the folder: [dspac
 
 
 ### Administrator Side Configuration 
-If your internet connection is hosted by a college or any private server, then it might be the case that your machine's IP address is n't registered for relaying emails to another domain address(for example: smtp.gmail.com). If that is so, then each time you try to register a new user(through GUI), an error is thrown, even if postfix is working in the terminal.
+If your internet connection is hosted by a college or any private server, then it might be the case that your machine's IP address isn't registered for relaying emails to another domain address(for example: smtp.gmail.com). If that is so, then each time you try to register a new user(through GUI), an error is thrown, even if postfix is working in the terminal.
 Below is the screen-shot of the error which occurred in our case.
 
-[[https://image.ibb.co/dAZh7k/Screenshot_from_2017_06_15_14_43_46.png]]
+[[https://image.ibb.co/hN3Rsk/registererror.png]]
 
 To fix the above error, contact the administrator of the host server. 
 
