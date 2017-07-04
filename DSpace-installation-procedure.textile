@@ -127,7 +127,7 @@ Update file permissions for the policy
 
 **2.4.7	Setup user permissions**
 <pre><code>cd
-sudo adduser tomcat7 dspace  // dspace is user accont in ubuntu remote server
+sudo adduser tomcat7 dspace  // dspace is user account in ubuntu remote server
 sudo adduser dspace tomcat7</code></pre>
 
 **2.4.8	Restart the tomcat server**
